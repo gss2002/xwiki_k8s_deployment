@@ -1,5 +1,5 @@
 # ---- builder: download + assemble tomcat layout ----
-FROM rockylinux:9-minimal AS builder
+FROM rockylinux:10-minimal AS builder
 
 LABEL maintainer="greg@senia.org"
 
@@ -40,7 +40,7 @@ RUN curl -fsSL -o xwiki.war \
 
 
 # ---- runtime: only what we need to run ----
-FROM rockylinux:9-minimal
+FROM rockylinux:10-minimal
 
 LABEL maintainer="greg@senia.org"
 
